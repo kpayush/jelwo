@@ -1,0 +1,78 @@
+[{
+  "_id": {
+    "$oid": "691eff17910f64f7e0b196f7"
+  },
+  "frontImg": "1763639063468-about-1.webp",
+  "backImg": "1763639063481-earning-back.webp",
+  "price": 15,
+  "discount": 20,
+  "rating": 2,
+  "discountPercentage": 25,
+  "title": "Simple Pearl Earring",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691effea910f64f7e0b19702"
+  },
+  "frontImg": "1768928909556-banglefront1.webp",
+  "backImg": "1768928909556-bangle front.webp",
+  "price": 18,
+  "discount": 10,
+  "rating": 1,
+  "discountPercentage": 10,
+  "title": "blossum diamond bangle",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691f00c3910f64f7e0b19705"
+  },
+  "frontImg": "1763639491527-about-7.webp",
+  "backImg": "1763639491532-ring-back.webp",
+  "price": 22,
+  "discount": 40,
+  "rating": 4,
+  "discountPercentage": 45,
+  "title": "Chic diamond ring",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691f03c0910f64f7e0b19711"
+  },
+  "frontImg": "1763640256898-design-front4.webp",
+  "backImg": "1763640256898-design-back4.webp",
+  "price": 18,
+  "discount": 50,
+  "rating": 2,
+  "discountPercentage": 64,
+  "title": "Gemstone jhumkas",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691f04e2910f64f7e0b1971e"
+  },
+  "frontImg": "1763640546440-about-9.webp",
+  "backImg": "1763640546440-diamondring-back.webp",
+  "price": 122,
+  "discount": 10,
+  "rating": 4,
+  "discountPercentage": 2,
+  "title": "Cluster diamond ring",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691f0537910f64f7e0b19721"
+  },
+  "frontImg": "1763640631035-designfront-8.webp",
+  "backImg": "1763640631035-design-back8.webp",
+  "price": 28,
+  "discount": 5,
+  "rating": 1,
+  "discountPercentage": 4,
+  "title": "Flora diamond bangle",
+  "__v": 0
+}]
